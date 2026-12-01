@@ -7,6 +7,8 @@ standalone Python script. It needs only the Python standard library.
 It works with Odoo Online (odoo.com) and Odoo 17 to 20, and it prints over
 LAN (TCP 9100), raw USB, a device file, CUPS, or a Windows RAW port.
 
+![Screenshot of the web interface](docs/odoo-receipts-test.png)
+
 ## What it does
 
 - Polls the store for new confirmed website orders and prints a receipt for
